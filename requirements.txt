@@ -1,0 +1,8 @@
+Flask
+flask-cors
+opencv-python-headless
+numpy
+scikit-learn
+matplotlib
+Pillow
+gunicorn
